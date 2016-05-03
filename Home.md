@@ -1,3 +1,3 @@
-# Swift LispKit
+# Swift NumberKit
 
-Welcome to the Swift LispKit Wiki. This wiki is work in progress.
+Welcome to the Swift NumberKit Wiki. This wiki is work in progress.
